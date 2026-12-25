@@ -2,3 +2,7 @@
 /runs.csv
 /summary.csv
 __pycache__/
+
+.venv/
+.ipynb_checkpoints/
+results_jupyter/

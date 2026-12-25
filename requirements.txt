@@ -1,0 +1,5 @@
+notebook>=7,<8
+ipykernel>=6,<8
+numpy>=1.24,<3
+pandas>=2,<4
+matplotlib>=3.7,<4
